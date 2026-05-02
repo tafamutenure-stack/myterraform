@@ -1,2 +1,2 @@
 rg_name = "thirdparty"
-storage_account = "professorstorageacct2026"
+storage_account = "tafastorageacct2026"
